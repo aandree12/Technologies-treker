@@ -1,0 +1,148 @@
+.technology-card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 15px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid #ccc;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.technology-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.technology-card h3 {
+  margin: 0 0 10px 0;
+  color: #222;
+  font-size: 1.3em;
+}
+
+.technology-card p {
+  margin: 0 0 15px 0;
+  color: #333;
+  line-height: 1.5;
+}
+
+.status {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.9em;
+  font-weight: bold;
+}
+
+.status-not-started {
+  background-color: #ffebee;
+  color: #c62828;
+  border-left-color: #ff6b6b;
+}
+
+.status-in-progress {
+  background-color: #fff3e0;
+  color: #e65100;
+  border-left-color: #4ecdc4;
+}
+
+.status-completed {
+  background-color: #e8f5e9;
+  color: #1b5e20;
+  border-left-color: #45b7d1;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.card-header h3 {
+  margin: 0;
+  flex: 1;
+  color: #222;
+}
+
+.card-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.notes-toggle-btn {
+  background: none;
+  border: none;
+  font-size: 1.2em;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+  color: #555;
+}
+
+.detail-link {
+  background: none;
+  border: none;
+  font-size: 1.2em;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+  color: #555;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.notes-toggle-btn:hover,
+.detail-link:hover {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+.notes-section {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.notes-section h4 {
+  margin: 0 0 10px 0;
+  color: #444;
+  font-size: 0.9em;
+  font-weight: 600;
+}
+
+.notes-textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 0.9em;
+  resize: vertical;
+  min-height: 60px;
+  transition: border-color 0.3s ease;
+  color: #333; /* ЯВНО УКАЗЫВАЕМ ЦВЕТ ТЕКСТА */
+  background-color: white; /* ЯВНО УКАЗЫВАЕМ ФОН */
+}
+
+.notes-textarea:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.1);
+  color: #333; /* ЦВЕТ ТЕКСТА ПРИ ФОКУСЕ */
+  background-color: white; /* ФОН ПРИ ФОКУСЕ */
+}
+
+.notes-textarea::placeholder {
+  color: #999;
+}
+
+.notes-info {
+  font-size: 0.8em;
+  color: #666;
+  margin-top: 5px;
+  text-align: right;
+}

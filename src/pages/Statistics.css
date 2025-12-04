@@ -1,0 +1,116 @@
+.stats-grid {
+  display: grid;
+  gap: 20px;
+}
+
+.stats-card {
+  background: white;
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.stats-card h2 {
+  margin: 0 0 20px 0;
+  color: #333;
+  font-size: 1.3em;
+}
+
+.time-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.time-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  border-radius: 8px;
+  background: #f8f9fa;
+}
+
+.time-card.completed {
+  border-left: 4px solid #4caf50;
+}
+
+.time-card.remaining {
+  border-left: 4px solid #ff9800;
+}
+
+.time-card.total {
+  border-left: 4px solid #667eea;
+}
+
+.time-icon {
+  font-size: 2em;
+}
+
+.time-value {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.time-label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.time-subtext {
+  font-size: 0.8em;
+  color: #666;
+}
+
+.achievements-list {
+  display: grid;
+  gap: 15px;
+}
+
+.achievement-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border-left: 4px solid #4CAF50;
+}
+
+.achievement-icon {
+  font-size: 2em;
+}
+
+.achievement-details h4 {
+  margin: 0 0 5px 0;
+  color: #333;
+}
+
+.achievement-details p {
+  margin: 0 0 8px 0;
+  color: #666;
+  font-size: 0.9em;
+}
+
+.achievement-date {
+  font-size: 0.8em;
+  color: #888;
+}
+
+@media (max-width: 768px) {
+  .time-cards {
+    grid-template-columns: 1fr;
+  }
+  
+  .stats-card {
+    padding: 20px;
+  }
+  
+  .achievement-item {
+    flex-direction: column;
+    text-align: center;
+  }
+}

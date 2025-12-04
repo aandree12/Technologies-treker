@@ -1,0 +1,89 @@
+.achievement-notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1001;
+  animation: slideInRight 0.5s ease-out;
+}
+
+.achievement-notification-content {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-width: 300px;
+  max-width: 400px;
+}
+
+.achievement-icon {
+  font-size: 2em;
+  flex-shrink: 0;
+}
+
+.achievement-text {
+  flex: 1;
+}
+
+.achievement-text h4 {
+  margin: 0 0 5px 0;
+  font-size: 0.9em;
+  opacity: 0.9;
+}
+
+.achievement-text h3 {
+  margin: 0 0 5px 0;
+  font-size: 1.1em;
+}
+
+.achievement-text p {
+  margin: 0;
+  font-size: 0.8em;
+  opacity: 0.8;
+}
+
+.dismiss-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.5em;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dismiss-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .achievement-notification {
+    left: 20px;
+    right: 20px;
+    top: 10px;
+  }
+  
+  .achievement-notification-content {
+    min-width: auto;
+    max-width: none;
+  }
+}

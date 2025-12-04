@@ -1,0 +1,88 @@
+.quick-actions {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.quick-actions h3 {
+  margin: 0 0 15px 0;
+  color: #333;
+}
+
+.completion-stats {
+  text-align: center;
+  margin-bottom: 15px;
+  padding: 10px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  font-weight: bold;
+  color: #333;
+}
+
+.action-buttons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+}
+
+.action-btn {
+  padding: 12px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9em;
+  transition: all 0.3s ease;
+  color: white;
+  font-weight: bold;
+  text-align: center;
+}
+
+.action-btn.completed {
+  background: #4caf50;
+}
+
+.action-btn.reset {
+  background: #f44336;
+}
+
+.action-btn.export {
+  background: #2196f3;
+}
+
+.action-btn.import {
+  background: #ff9800;
+}
+
+.action-btn.close-btn {
+  background: #667eea;
+  margin-top: 15px;
+}
+
+.action-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.export-modal-content,
+.import-modal-content {
+  text-align: center;
+}
+
+.export-modal-content p,
+.import-modal-content p {
+  margin: 10px 0;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .action-buttons {
+    grid-template-columns: 1fr;
+  }
+  
+  .action-btn {
+    padding: 15px 12px;
+  }
+}

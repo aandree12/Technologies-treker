@@ -1,0 +1,18 @@
+.window-tracker {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid #667eea;
+}
+
+.window-tracker h2 {
+  margin: 0 0 15px 0;
+  color: #333;
+}
+
+.size-info p {
+  margin: 8px 0;
+  color: #555;
+}

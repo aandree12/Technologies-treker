@@ -1,0 +1,190 @@
+.settings-page {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.settings-sections {
+  display: grid;
+  gap: 30px;
+}
+
+.settings-section {
+  background: white;
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.settings-section h2 {
+  margin: 0 0 20px 0;
+  color: #333;
+  font-size: 1.3em;
+}
+
+.data-management {
+  display: grid;
+  gap: 25px;
+}
+
+.data-action {
+  padding: 20px;
+  border: 2px solid #f0f0f0;
+  border-radius: 8px;
+}
+
+.data-action h3 {
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+.data-action p {
+  margin: 0 0 15px 0;
+  color: #666;
+}
+
+.import-controls {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.file-input {
+  flex: 1;
+  padding: 10px;
+  border: 2px dashed #e0e0e0;
+  border-radius: 6px;
+  background: #f8f9fa;
+}
+
+.danger-zone {
+  border-color: #f44336;
+  background: #fff5f5;
+}
+
+.danger-zone h3 {
+  color: #f44336;
+}
+
+.app-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.info-item:last-child {
+  border-bottom: none;
+}
+
+.info-label {
+  font-weight: 600;
+  color: #333;
+}
+
+.info-value {
+  color: #666;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .settings-section {
+    padding: 20px;
+  }
+  
+  .import-controls {
+    flex-direction: column;
+  }
+  
+  .app-info {
+    grid-template-columns: 1fr;
+  }
+}
+/* Добавьте в конец Settings.css */
+
+.debug-actions {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+.debug-info {
+  background: #fff3cd;
+  border: 1px solid #ffeaa7;
+  border-radius: 8px;
+  padding: 15px;
+  margin-top: 15px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.debug-info h4 {
+  margin: 0 0 10px 0;
+  color: #856404;
+}
+
+.debug-info pre {
+  margin: 0;
+  font-family: 'Courier New', monospace;
+  font-size: 0.8em;
+  color: #856404;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+@media (max-width: 768px) {
+  .debug-actions {
+    flex-direction: column;
+  }
+  
+  .debug-actions .btn {
+    width: 100%;
+  }
+}
+/* Стили для инструментов отладки */
+.debug-tools {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+.debug-info {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 15px;
+  margin-top: 15px;
+  border-left: 4px solid #17a2b8;
+}
+
+.debug-info p {
+  margin: 5px 0;
+  color: #333;
+}
+
+.btn-info {
+  background: #17a2b8;
+  color: white;
+}
+
+.btn-warning {
+  background: #ffc107;
+  color: #212529;
+}
+
+@media (max-width: 768px) {
+  .debug-tools {
+    flex-direction: column;
+  }
+  
+  .debug-tools .btn {
+    width: 100%;
+  }
+}
